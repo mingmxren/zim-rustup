@@ -1,0 +1,7 @@
+= zim-podman
+
+https://github.com/zimfw/zimfw[zim module] for https://rustup.rs/[rustup].
+
+== Features
+
+* Completion
